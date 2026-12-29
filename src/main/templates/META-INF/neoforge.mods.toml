@@ -42,11 +42,11 @@ displayName="${mod_name}" #mandatory
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-#authors="${mod_authors}"
+#authors="qiuxi116"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-${mod_description}
+A predator made of living flesh. It grows, it hungers, it feeds.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
